@@ -106,7 +106,9 @@ MioAccounts a été testé sur les environnements suivants :
 - Ubuntu 24.04
 - Linux Mint 22.1
 
-## Les binaires fournis sont destinés à ces plateformes et devraient fonctionner sur des systèmes proches, sans garantie exhaustive.
+Les binaires fournis sont destinés à ces plateformes et devraient fonctionner sur des systèmes proches, sans garantie exhaustive.
+
+---
 
 ## 💾 Format de fichier `.mia`
 
